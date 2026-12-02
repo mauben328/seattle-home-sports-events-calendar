@@ -48,12 +48,12 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-11-30T20:23:28.628331+00:00"
+    "last_success_utc": "2026-12-02T04:43:51.126052+00:00"
   },
   "CFB": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-11-30T20:23:28.628331+00:00"
+    "last_success_utc": "2026-12-02T04:43:51.126052+00:00"
   },
   "MLB": {
     "consecutive_failures": 0,
@@ -63,8 +63,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Boston Red Sox",
         "venue": "T-Mobile Park",
-        "start": "2027-03-24T04:00:00+00:00",
-        "end": "2027-03-24T07:00:00+00:00",
+        "start": "2027-03-25T00:10:00+00:00",
+        "end": "2027-03-25T03:10:00+00:00",
         "completed": false
       },
       {
@@ -72,8 +72,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Boston Red Sox",
         "venue": "T-Mobile Park",
-        "start": "2027-03-26T04:00:00+00:00",
-        "end": "2027-03-26T07:00:00+00:00",
+        "start": "2027-03-27T01:40:00+00:00",
+        "end": "2027-03-27T04:40:00+00:00",
         "completed": false
       },
       {
@@ -81,8 +81,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Boston Red Sox",
         "venue": "T-Mobile Park",
-        "start": "2027-03-27T04:00:00+00:00",
-        "end": "2027-03-27T07:00:00+00:00",
+        "start": "2027-03-28T01:40:00+00:00",
+        "end": "2027-03-28T04:40:00+00:00",
         "completed": false
       },
       {
@@ -90,8 +90,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Boston Red Sox",
         "venue": "T-Mobile Park",
-        "start": "2027-03-28T04:00:00+00:00",
-        "end": "2027-03-28T07:00:00+00:00",
+        "start": "2027-03-28T20:10:00+00:00",
+        "end": "2027-03-28T23:10:00+00:00",
         "completed": false
       },
       {
@@ -99,8 +99,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Texas Rangers",
         "venue": "T-Mobile Park",
-        "start": "2027-03-29T04:00:00+00:00",
-        "end": "2027-03-29T07:00:00+00:00",
+        "start": "2027-03-30T01:40:00+00:00",
+        "end": "2027-03-30T04:40:00+00:00",
         "completed": false
       },
       {
@@ -108,8 +108,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Texas Rangers",
         "venue": "T-Mobile Park",
-        "start": "2027-03-30T04:00:00+00:00",
-        "end": "2027-03-30T07:00:00+00:00",
+        "start": "2027-03-31T01:40:00+00:00",
+        "end": "2027-03-31T04:40:00+00:00",
         "completed": false
       },
       {
@@ -117,8 +117,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Texas Rangers",
         "venue": "T-Mobile Park",
-        "start": "2027-03-31T04:00:00+00:00",
-        "end": "2027-03-31T07:00:00+00:00",
+        "start": "2027-03-31T20:10:00+00:00",
+        "end": "2027-03-31T23:10:00+00:00",
         "completed": false
       },
       {
@@ -126,8 +126,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Colorado Rockies",
         "venue": "T-Mobile Park",
-        "start": "2027-04-09T04:00:00+00:00",
-        "end": "2027-04-09T07:00:00+00:00",
+        "start": "2027-04-10T01:40:00+00:00",
+        "end": "2027-04-10T04:40:00+00:00",
         "completed": false
       },
       {
@@ -135,8 +135,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Colorado Rockies",
         "venue": "T-Mobile Park",
-        "start": "2027-04-10T04:00:00+00:00",
-        "end": "2027-04-10T07:00:00+00:00",
+        "start": "2027-04-11T01:40:00+00:00",
+        "end": "2027-04-11T04:40:00+00:00",
         "completed": false
       },
       {
@@ -144,8 +144,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Colorado Rockies",
         "venue": "T-Mobile Park",
-        "start": "2027-04-11T04:00:00+00:00",
-        "end": "2027-04-11T07:00:00+00:00",
+        "start": "2027-04-11T20:10:00+00:00",
+        "end": "2027-04-11T23:10:00+00:00",
         "completed": false
       },
       {
@@ -153,8 +153,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Chicago White Sox",
         "venue": "T-Mobile Park",
-        "start": "2027-04-13T04:00:00+00:00",
-        "end": "2027-04-13T07:00:00+00:00",
+        "start": "2027-04-14T01:40:00+00:00",
+        "end": "2027-04-14T04:40:00+00:00",
         "completed": false
       },
       {
@@ -162,8 +162,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Chicago White Sox",
         "venue": "T-Mobile Park",
-        "start": "2027-04-14T04:00:00+00:00",
-        "end": "2027-04-14T07:00:00+00:00",
+        "start": "2027-04-15T01:40:00+00:00",
+        "end": "2027-04-15T04:40:00+00:00",
         "completed": false
       },
       {
@@ -171,8 +171,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Chicago White Sox",
         "venue": "T-Mobile Park",
-        "start": "2027-04-15T04:00:00+00:00",
-        "end": "2027-04-15T07:00:00+00:00",
+        "start": "2027-04-15T20:10:00+00:00",
+        "end": "2027-04-15T23:10:00+00:00",
         "completed": false
       },
       {
@@ -180,8 +180,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Houston Astros",
         "venue": "T-Mobile Park",
-        "start": "2027-04-16T04:00:00+00:00",
-        "end": "2027-04-16T07:00:00+00:00",
+        "start": "2027-04-17T01:40:00+00:00",
+        "end": "2027-04-17T04:40:00+00:00",
         "completed": false
       },
       {
@@ -198,8 +198,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Houston Astros",
         "venue": "T-Mobile Park",
-        "start": "2027-04-18T04:00:00+00:00",
-        "end": "2027-04-18T07:00:00+00:00",
+        "start": "2027-04-18T20:10:00+00:00",
+        "end": "2027-04-18T23:10:00+00:00",
         "completed": false
       },
       {
@@ -207,8 +207,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Minnesota Twins",
         "venue": "T-Mobile Park",
-        "start": "2027-04-30T04:00:00+00:00",
-        "end": "2027-04-30T07:00:00+00:00",
+        "start": "2027-05-01T01:40:00+00:00",
+        "end": "2027-05-01T04:40:00+00:00",
         "completed": false
       },
       {
@@ -216,8 +216,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Minnesota Twins",
         "venue": "T-Mobile Park",
-        "start": "2027-05-01T04:00:00+00:00",
-        "end": "2027-05-01T07:00:00+00:00",
+        "start": "2027-05-02T01:40:00+00:00",
+        "end": "2027-05-02T04:40:00+00:00",
         "completed": false
       },
       {
@@ -225,8 +225,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Minnesota Twins",
         "venue": "T-Mobile Park",
-        "start": "2027-05-02T04:00:00+00:00",
-        "end": "2027-05-02T07:00:00+00:00",
+        "start": "2027-05-02T20:10:00+00:00",
+        "end": "2027-05-02T23:10:00+00:00",
         "completed": false
       },
       {
@@ -234,8 +234,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Los Angeles Dodgers",
         "venue": "T-Mobile Park",
-        "start": "2027-05-03T04:00:00+00:00",
-        "end": "2027-05-03T07:00:00+00:00",
+        "start": "2027-05-04T01:40:00+00:00",
+        "end": "2027-05-04T04:40:00+00:00",
         "completed": false
       },
       {
@@ -243,8 +243,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Los Angeles Dodgers",
         "venue": "T-Mobile Park",
-        "start": "2027-05-04T04:00:00+00:00",
-        "end": "2027-05-04T07:00:00+00:00",
+        "start": "2027-05-05T01:40:00+00:00",
+        "end": "2027-05-05T04:40:00+00:00",
         "completed": false
       },
       {
@@ -252,8 +252,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Los Angeles Dodgers",
         "venue": "T-Mobile Park",
-        "start": "2027-05-05T04:00:00+00:00",
-        "end": "2027-05-05T07:00:00+00:00",
+        "start": "2027-05-06T01:40:00+00:00",
+        "end": "2027-05-06T04:40:00+00:00",
         "completed": false
       },
       {
@@ -261,8 +261,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Pittsburgh Pirates",
         "venue": "T-Mobile Park",
-        "start": "2027-05-14T04:00:00+00:00",
-        "end": "2027-05-14T07:00:00+00:00",
+        "start": "2027-05-15T01:40:00+00:00",
+        "end": "2027-05-15T04:40:00+00:00",
         "completed": false
       },
       {
@@ -270,8 +270,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Pittsburgh Pirates",
         "venue": "T-Mobile Park",
-        "start": "2027-05-15T04:00:00+00:00",
-        "end": "2027-05-15T07:00:00+00:00",
+        "start": "2027-05-16T01:40:00+00:00",
+        "end": "2027-05-16T04:40:00+00:00",
         "completed": false
       },
       {
@@ -279,8 +279,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Pittsburgh Pirates",
         "venue": "T-Mobile Park",
-        "start": "2027-05-16T04:00:00+00:00",
-        "end": "2027-05-16T07:00:00+00:00",
+        "start": "2027-05-16T20:10:00+00:00",
+        "end": "2027-05-16T23:10:00+00:00",
         "completed": false
       },
       {
@@ -288,8 +288,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Tampa Bay Rays",
         "venue": "T-Mobile Park",
-        "start": "2027-05-21T04:00:00+00:00",
-        "end": "2027-05-21T07:00:00+00:00",
+        "start": "2027-05-22T02:10:00+00:00",
+        "end": "2027-05-22T05:10:00+00:00",
         "completed": false
       },
       {
@@ -297,8 +297,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Tampa Bay Rays",
         "venue": "T-Mobile Park",
-        "start": "2027-05-22T04:00:00+00:00",
-        "end": "2027-05-22T07:00:00+00:00",
+        "start": "2027-05-23T02:10:00+00:00",
+        "end": "2027-05-23T05:10:00+00:00",
         "completed": false
       },
       {
@@ -306,8 +306,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Tampa Bay Rays",
         "venue": "T-Mobile Park",
-        "start": "2027-05-23T04:00:00+00:00",
-        "end": "2027-05-23T07:00:00+00:00",
+        "start": "2027-05-23T20:10:00+00:00",
+        "end": "2027-05-23T23:10:00+00:00",
         "completed": false
       },
       {
@@ -315,8 +315,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Athletics",
         "venue": "T-Mobile Park",
-        "start": "2027-05-24T04:00:00+00:00",
-        "end": "2027-05-24T07:00:00+00:00",
+        "start": "2027-05-25T01:40:00+00:00",
+        "end": "2027-05-25T04:40:00+00:00",
         "completed": false
       },
       {
@@ -324,8 +324,8 @@
         "league": "MLB",
         "title": "Seattle Mariners - Athletics",
         "venue": "T-Mobile Park",
-        "start": "2027-05-25T04:00:00+00:00",
-        "end": "2027-05-25T07:00:00+00:00",
+        "start": "2027-05-26T01:40:00+00:00",
+        "end": "2027-05-26T04:40:00+00:00",
         "completed": false
       },
       {
@@ -333,12 +333,12 @@
         "league": "MLB",
         "title": "Seattle Mariners - Athletics",
         "venue": "T-Mobile Park",
-        "start": "2027-05-26T04:00:00+00:00",
-        "end": "2027-05-26T07:00:00+00:00",
+        "start": "2027-05-26T20:10:00+00:00",
+        "end": "2027-05-26T23:10:00+00:00",
         "completed": false
       }
     ],
-    "last_success_utc": "2026-11-30T20:23:28.628331+00:00"
+    "last_success_utc": "2026-12-02T04:43:51.126052+00:00"
   },
   "NHL": {
     "consecutive_failures": 0,
@@ -639,14 +639,23 @@
         "start": "2027-03-26T01:40:00+00:00",
         "end": "2027-03-26T04:10:00+00:00",
         "completed": false
+      },
+      {
+        "uid": "espn-nhl-401893648",
+        "league": "NHL",
+        "title": "Seattle Kraken - Utah Mammoth",
+        "venue": "Climate Pledge Arena",
+        "start": "2027-03-31T01:40:00+00:00",
+        "end": "2027-03-31T04:10:00+00:00",
+        "completed": false
       }
     ],
-    "last_success_utc": "2026-11-30T20:23:28.628331+00:00"
+    "last_success_utc": "2026-12-02T04:43:51.126052+00:00"
   },
   "WNBA": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-11-30T20:23:28.628331+00:00"
+    "last_success_utc": "2026-12-02T04:43:51.126052+00:00"
   },
   "MLS": {
     "consecutive_failures": 0,
@@ -670,26 +679,16 @@
         "completed": true
       }
     ],
-    "last_success_utc": "2026-11-30T20:23:28.628331+00:00"
+    "last_success_utc": "2026-12-02T04:43:51.126052+00:00"
   },
   "NWSL": {
     "consecutive_failures": 0,
-    "cached_events": [
-      {
-        "uid": "espn-nwsl-401854037",
-        "league": "NWSL",
-        "title": "Seattle Reign FC 1 - 0 Orlando Pride",
-        "venue": "Lumen Field",
-        "start": "2026-11-01T22:00:00+00:00",
-        "end": "2026-11-02T00:00:00+00:00",
-        "completed": true
-      }
-    ],
-    "last_success_utc": "2026-11-30T20:23:28.628331+00:00"
+    "cached_events": [],
+    "last_success_utc": "2026-12-02T04:43:51.126052+00:00"
   },
   "WorldCup": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-11-30T20:23:28.628331+00:00"
+    "last_success_utc": "2026-12-02T04:43:51.126052+00:00"
   }
 }
