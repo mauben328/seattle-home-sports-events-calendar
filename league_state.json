@@ -3,15 +3,6 @@
     "consecutive_failures": 0,
     "cached_events": [
       {
-        "uid": "espn-nfl-401873036",
-        "league": "NFL",
-        "title": "Seattle Seahawks 17 - 34 Chicago Bears",
-        "venue": "Lumen Field",
-        "start": "2026-11-03T01:15:00+00:00",
-        "end": "2026-11-03T04:15:00+00:00",
-        "completed": true
-      },
-      {
         "uid": "espn-nfl-401873048",
         "league": "NFL",
         "title": "Seattle Seahawks 17 - 3 Arizona Cardinals",
@@ -48,12 +39,12 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-02T04:43:51.126052+00:00"
+    "last_success_utc": "2026-12-03T09:12:52.360770+00:00"
   },
   "CFB": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-02T04:43:51.126052+00:00"
+    "last_success_utc": "2026-12-03T09:12:52.360770+00:00"
   },
   "MLB": {
     "consecutive_failures": 0,
@@ -338,7 +329,7 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-02T04:43:51.126052+00:00"
+    "last_success_utc": "2026-12-03T09:12:52.360770+00:00"
   },
   "NHL": {
     "consecutive_failures": 0,
@@ -400,11 +391,11 @@
       {
         "uid": "espn-nhl-401892837",
         "league": "NHL",
-        "title": "Seattle Kraken - Dallas Stars",
+        "title": "Seattle Kraken 2 - 4 Dallas Stars",
         "venue": "Climate Pledge Arena",
         "start": "2026-12-02T02:40:00+00:00",
         "end": "2026-12-02T05:10:00+00:00",
-        "completed": false
+        "completed": true
       },
       {
         "uid": "espn-nhl-401892852",
@@ -650,12 +641,12 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-02T04:43:51.126052+00:00"
+    "last_success_utc": "2026-12-03T09:12:52.360770+00:00"
   },
   "WNBA": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-02T04:43:51.126052+00:00"
+    "last_success_utc": "2026-12-03T09:12:52.360770+00:00"
   },
   "MLS": {
     "consecutive_failures": 0,
@@ -679,16 +670,16 @@
         "completed": true
       }
     ],
-    "last_success_utc": "2026-12-02T04:43:51.126052+00:00"
+    "last_success_utc": "2026-12-03T09:12:52.360770+00:00"
   },
   "NWSL": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-02T04:43:51.126052+00:00"
+    "last_success_utc": "2026-12-03T09:12:52.360770+00:00"
   },
   "WorldCup": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-02T04:43:51.126052+00:00"
+    "last_success_utc": "2026-12-03T09:12:52.360770+00:00"
   }
 }
