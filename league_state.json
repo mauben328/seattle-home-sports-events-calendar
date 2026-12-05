@@ -39,12 +39,12 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-04T16:07:20.109493+00:00"
+    "last_success_utc": "2026-12-05T16:27:35.219601+00:00"
   },
   "CFB": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-04T16:07:20.109493+00:00"
+    "last_success_utc": "2026-12-05T16:27:35.219601+00:00"
   },
   "MLB": {
     "consecutive_failures": 0,
@@ -329,20 +329,11 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-04T16:07:20.109493+00:00"
+    "last_success_utc": "2026-12-05T16:27:35.219601+00:00"
   },
   "NHL": {
     "consecutive_failures": 0,
     "cached_events": [
-      {
-        "uid": "espn-nhl-401892647",
-        "league": "NHL",
-        "title": "Seattle Kraken 2 - 1 Calgary Flames",
-        "venue": "Climate Pledge Arena",
-        "start": "2026-11-05T03:00:00+00:00",
-        "end": "2026-11-05T05:30:00+00:00",
-        "completed": true
-      },
       {
         "uid": "espn-nhl-401892664",
         "league": "NHL",
@@ -639,14 +630,23 @@
         "start": "2027-03-31T01:40:00+00:00",
         "end": "2027-03-31T04:10:00+00:00",
         "completed": false
+      },
+      {
+        "uid": "espn-nhl-401893675",
+        "league": "NHL",
+        "title": "Seattle Kraken - Winnipeg Jets",
+        "venue": "Climate Pledge Arena",
+        "start": "2027-04-03T23:00:00+00:00",
+        "end": "2027-04-04T01:30:00+00:00",
+        "completed": false
       }
     ],
-    "last_success_utc": "2026-12-04T16:07:20.109493+00:00"
+    "last_success_utc": "2026-12-05T16:27:35.219601+00:00"
   },
   "WNBA": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-04T16:07:20.109493+00:00"
+    "last_success_utc": "2026-12-05T16:27:35.219601+00:00"
   },
   "MLS": {
     "consecutive_failures": 0,
@@ -670,16 +670,16 @@
         "completed": true
       }
     ],
-    "last_success_utc": "2026-12-04T16:07:20.109493+00:00"
+    "last_success_utc": "2026-12-05T16:27:35.219601+00:00"
   },
   "NWSL": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-04T16:07:20.109493+00:00"
+    "last_success_utc": "2026-12-05T16:27:35.219601+00:00"
   },
   "WorldCup": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-04T16:07:20.109493+00:00"
+    "last_success_utc": "2026-12-05T16:27:35.219601+00:00"
   }
 }
