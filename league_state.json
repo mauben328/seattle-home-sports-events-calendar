@@ -14,11 +14,11 @@
       {
         "uid": "espn-nfl-401873108",
         "league": "NFL",
-        "title": "Seattle Seahawks - Dallas Cowboys",
+        "title": "Seattle Seahawks 36 - 10 Dallas Cowboys",
         "venue": "Lumen Field",
         "start": "2026-12-08T01:15:00+00:00",
         "end": "2026-12-08T04:15:00+00:00",
-        "completed": false
+        "completed": true
       },
       {
         "uid": "espn-nfl-401873121",
@@ -39,12 +39,12 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-07T20:53:20.123566+00:00"
+    "last_success_utc": "2026-12-08T19:37:58.936191+00:00"
   },
   "CFB": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-07T20:53:20.123566+00:00"
+    "last_success_utc": "2026-12-08T19:37:58.936191+00:00"
   },
   "MLB": {
     "consecutive_failures": 0,
@@ -336,22 +336,22 @@
         "start": "2027-06-05T02:10:00+00:00",
         "end": "2027-06-05T05:10:00+00:00",
         "completed": false
+      },
+      {
+        "uid": "espn-mlb-401894732",
+        "league": "MLB",
+        "title": "Seattle Mariners - Washington Nationals",
+        "venue": "T-Mobile Park",
+        "start": "2027-06-06T02:10:00+00:00",
+        "end": "2027-06-06T05:10:00+00:00",
+        "completed": false
       }
     ],
-    "last_success_utc": "2026-12-07T20:53:20.123566+00:00"
+    "last_success_utc": "2026-12-08T19:37:58.936191+00:00"
   },
   "NHL": {
     "consecutive_failures": 0,
     "cached_events": [
-      {
-        "uid": "espn-nhl-401892664",
-        "league": "NHL",
-        "title": "Seattle Kraken 3 - 4 New York Rangers",
-        "venue": "Climate Pledge Arena",
-        "start": "2026-11-07T22:00:00+00:00",
-        "end": "2026-11-08T00:30:00+00:00",
-        "completed": true
-      },
       {
         "uid": "espn-nhl-401892752",
         "league": "NHL",
@@ -650,25 +650,16 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-07T20:53:20.123566+00:00"
+    "last_success_utc": "2026-12-08T19:37:58.936191+00:00"
   },
   "WNBA": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-07T20:53:20.123566+00:00"
+    "last_success_utc": "2026-12-08T19:37:58.936191+00:00"
   },
   "MLS": {
     "consecutive_failures": 0,
     "cached_events": [
-      {
-        "uid": "espn-mls-761948",
-        "league": "MLS",
-        "title": "Seattle Sounders FC 2 - 1 LAFC",
-        "venue": "Lumen Field",
-        "start": "2026-11-08T00:00:00+00:00",
-        "end": "2026-11-08T02:00:00+00:00",
-        "completed": true
-      },
       {
         "uid": "espn-mls-401933555",
         "league": "MLS",
@@ -679,16 +670,16 @@
         "completed": true
       }
     ],
-    "last_success_utc": "2026-12-07T20:53:20.123566+00:00"
+    "last_success_utc": "2026-12-08T19:37:58.936191+00:00"
   },
   "NWSL": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-07T20:53:20.123566+00:00"
+    "last_success_utc": "2026-12-08T19:37:58.936191+00:00"
   },
   "WorldCup": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-07T20:53:20.123566+00:00"
+    "last_success_utc": "2026-12-08T19:37:58.936191+00:00"
   }
 }
