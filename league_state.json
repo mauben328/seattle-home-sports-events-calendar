@@ -30,12 +30,12 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-11T00:24:10.112659+00:00"
+    "last_success_utc": "2026-12-12T00:38:44.661631+00:00"
   },
   "CFB": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-11T00:24:10.112659+00:00"
+    "last_success_utc": "2026-12-12T00:38:44.661631+00:00"
   },
   "MLB": {
     "consecutive_failures": 0,
@@ -354,9 +354,27 @@
         "start": "2027-06-08T01:40:00+00:00",
         "end": "2027-06-08T04:40:00+00:00",
         "completed": false
+      },
+      {
+        "uid": "espn-mlb-401894770",
+        "league": "MLB",
+        "title": "Seattle Mariners - St. Louis Cardinals",
+        "venue": "T-Mobile Park",
+        "start": "2027-06-09T01:40:00+00:00",
+        "end": "2027-06-09T04:40:00+00:00",
+        "completed": false
+      },
+      {
+        "uid": "espn-mlb-401894785",
+        "league": "MLB",
+        "title": "Seattle Mariners - St. Louis Cardinals",
+        "venue": "T-Mobile Park",
+        "start": "2027-06-09T19:40:00+00:00",
+        "end": "2027-06-09T22:40:00+00:00",
+        "completed": false
       }
     ],
-    "last_success_utc": "2026-12-11T00:24:10.112659+00:00"
+    "last_success_utc": "2026-12-12T00:38:44.661631+00:00"
   },
   "NHL": {
     "consecutive_failures": 0,
@@ -427,11 +445,11 @@
       {
         "uid": "espn-nhl-401892904",
         "league": "NHL",
-        "title": "Seattle Kraken - Washington Capitals",
+        "title": "Seattle Kraken 3 - 6 Washington Capitals",
         "venue": "Climate Pledge Arena",
-        "start": "2026-12-11T02:30:00+00:00",
-        "end": "2026-12-11T05:00:00+00:00",
-        "completed": false
+        "start": "2026-12-11T02:50:00+00:00",
+        "end": "2026-12-11T05:20:00+00:00",
+        "completed": true
       },
       {
         "uid": "espn-nhl-401892921",
@@ -659,12 +677,12 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-11T00:24:10.112659+00:00"
+    "last_success_utc": "2026-12-12T00:38:44.661631+00:00"
   },
   "WNBA": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-11T00:24:10.112659+00:00"
+    "last_success_utc": "2026-12-12T00:38:44.661631+00:00"
   },
   "MLS": {
     "consecutive_failures": 0,
@@ -679,16 +697,16 @@
         "completed": true
       }
     ],
-    "last_success_utc": "2026-12-11T00:24:10.112659+00:00"
+    "last_success_utc": "2026-12-12T00:38:44.661631+00:00"
   },
   "NWSL": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-11T00:24:10.112659+00:00"
+    "last_success_utc": "2026-12-12T00:38:44.661631+00:00"
   },
   "WorldCup": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-11T00:24:10.112659+00:00"
+    "last_success_utc": "2026-12-12T00:38:44.661631+00:00"
   }
 }
