@@ -3,15 +3,6 @@
     "consecutive_failures": 0,
     "cached_events": [
       {
-        "uid": "espn-nfl-401873108",
-        "league": "NFL",
-        "title": "Seattle Seahawks 36 - 10 Dallas Cowboys",
-        "venue": "Lumen Field",
-        "start": "2026-12-08T01:15:00+00:00",
-        "end": "2026-12-08T04:15:00+00:00",
-        "completed": true
-      },
-      {
         "uid": "espn-nfl-401873121",
         "league": "NFL",
         "title": "Seattle Seahawks - New York Giants",
@@ -19,6 +10,15 @@
         "start": "2026-12-13T21:25:00+00:00",
         "end": "2026-12-14T00:25:00+00:00",
         "completed": false
+      },
+      {
+        "uid": "espn-nfl-401873108",
+        "league": "NFL",
+        "title": "Seattle Seahawks 36 - 10 Dallas Cowboys",
+        "venue": "Lumen Field",
+        "start": "2026-12-08T01:15:00+00:00",
+        "end": "2026-12-08T04:15:00+00:00",
+        "completed": true
       },
       {
         "uid": "espn-nfl-401873143",
@@ -30,12 +30,12 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-12T23:13:20.533503+00:00"
+    "last_success_utc": "2026-12-13T22:57:25.190058+00:00"
   },
   "CFB": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-12T23:13:20.533503+00:00"
+    "last_success_utc": "2026-12-13T22:57:25.190058+00:00"
   },
   "MLB": {
     "consecutive_failures": 0,
@@ -374,7 +374,7 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-12T23:13:20.533503+00:00"
+    "last_success_utc": "2026-12-13T22:57:25.190058+00:00"
   },
   "NHL": {
     "consecutive_failures": 0,
@@ -454,11 +454,11 @@
       {
         "uid": "espn-nhl-401892921",
         "league": "NHL",
-        "title": "Seattle Kraken - Nashville Predators",
+        "title": "Seattle Kraken 2 - 3 Nashville Predators",
         "venue": "Climate Pledge Arena",
         "start": "2026-12-13T03:00:00+00:00",
         "end": "2026-12-13T05:30:00+00:00",
-        "completed": false
+        "completed": true
       },
       {
         "uid": "espn-nhl-401892992",
@@ -677,12 +677,12 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-12T23:13:20.533503+00:00"
+    "last_success_utc": "2026-12-13T22:57:25.190058+00:00"
   },
   "WNBA": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-12T23:13:20.533503+00:00"
+    "last_success_utc": "2026-12-13T22:57:25.190058+00:00"
   },
   "MLS": {
     "consecutive_failures": 0,
@@ -697,16 +697,16 @@
         "completed": true
       }
     ],
-    "last_success_utc": "2026-12-12T23:13:20.533503+00:00"
+    "last_success_utc": "2026-12-13T22:57:25.190058+00:00"
   },
   "NWSL": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-12T23:13:20.533503+00:00"
+    "last_success_utc": "2026-12-13T22:57:25.190058+00:00"
   },
   "WorldCup": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-12T23:13:20.533503+00:00"
+    "last_success_utc": "2026-12-13T22:57:25.190058+00:00"
   }
 }

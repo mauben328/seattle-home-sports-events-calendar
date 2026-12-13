@@ -1,27 +1,27 @@
 {
-  "run_utc": "2026-12-12T23:13:20Z",
+  "run_utc": "2026-12-13T22:57:25Z",
   "leagues": {
     "NFL": {
       "status": "fresh",
-      "fetched": 149,
+      "fetched": 148,
       "kept": 3,
       "in_season": true
     },
     "CFB": {
       "status": "fresh",
-      "fetched": 35,
+      "fetched": 25,
       "kept": 0,
       "in_season": true
     },
     "MLB": {
       "status": "fresh",
-      "fetched": 1498,
+      "fetched": 1503,
       "kept": 37,
       "in_season": false
     },
     "NHL": {
       "status": "fresh",
-      "fetched": 1045,
+      "fetched": 1035,
       "kept": 33,
       "in_season": true
     },
