@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-16T03:00:04Z",
+  "run_utc": "2026-12-16T18:08:03Z",
   "leagues": {
     "NFL": {
       "status": "fresh",
@@ -15,7 +15,7 @@
     },
     "MLB": {
       "status": "fresh",
-      "fetched": 1544,
+      "fetched": 1546,
       "kept": 37,
       "in_season": false
     },
