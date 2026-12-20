@@ -30,12 +30,12 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-19T13:24:34.643412+00:00"
+    "last_success_utc": "2026-12-20T13:35:05.374807+00:00"
   },
   "CFB": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-19T13:24:34.643412+00:00"
+    "last_success_utc": "2026-12-20T13:35:05.374807+00:00"
   },
   "MLB": {
     "consecutive_failures": 0,
@@ -372,22 +372,22 @@
         "start": "2027-06-09T19:40:00+00:00",
         "end": "2027-06-09T22:40:00+00:00",
         "completed": false
+      },
+      {
+        "uid": "espn-mlb-401894882",
+        "league": "MLB",
+        "title": "Seattle Mariners - Los Angeles Angels",
+        "venue": "T-Mobile Park",
+        "start": "2027-06-18T01:40:00+00:00",
+        "end": "2027-06-18T04:40:00+00:00",
+        "completed": false
       }
     ],
-    "last_success_utc": "2026-12-19T13:24:34.643412+00:00"
+    "last_success_utc": "2026-12-20T13:35:05.374807+00:00"
   },
   "NHL": {
     "consecutive_failures": 0,
     "cached_events": [
-      {
-        "uid": "espn-nhl-401892752",
-        "league": "NHL",
-        "title": "Seattle Kraken 5 - 1 Vancouver Canucks",
-        "venue": "Climate Pledge Arena",
-        "start": "2026-11-20T02:40:00+00:00",
-        "end": "2026-11-20T05:10:00+00:00",
-        "completed": true
-      },
       {
         "uid": "espn-nhl-401892778",
         "league": "NHL",
@@ -677,27 +677,17 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-19T13:24:34.643412+00:00"
+    "last_success_utc": "2026-12-20T13:35:05.374807+00:00"
   },
   "WNBA": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-19T13:24:34.643412+00:00"
+    "last_success_utc": "2026-12-20T13:35:05.374807+00:00"
   },
   "MLS": {
     "consecutive_failures": 0,
-    "cached_events": [
-      {
-        "uid": "espn-mls-401933555",
-        "league": "MLS",
-        "title": "Seattle Sounders FC 1 - 1 Real Salt Lake",
-        "venue": "Lumen Field",
-        "start": "2026-11-20T03:00:00+00:00",
-        "end": "2026-11-20T05:00:00+00:00",
-        "completed": true
-      }
-    ],
-    "last_success_utc": "2026-12-19T13:24:34.643412+00:00"
+    "cached_events": [],
+    "last_success_utc": "2026-12-20T13:35:05.374807+00:00"
   },
   "NWSL": {
     "consecutive_failures": 0,
@@ -730,11 +720,11 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-19T13:24:34.643412+00:00"
+    "last_success_utc": "2026-12-20T13:35:05.374807+00:00"
   },
   "WorldCup": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-19T13:24:34.643412+00:00"
+    "last_success_utc": "2026-12-20T13:35:05.374807+00:00"
   }
 }
