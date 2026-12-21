@@ -30,12 +30,12 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-20T13:35:05.374807+00:00"
+    "last_success_utc": "2026-12-21T16:58:37.564724+00:00"
   },
   "CFB": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-20T13:35:05.374807+00:00"
+    "last_success_utc": "2026-12-21T16:58:37.564724+00:00"
   },
   "MLB": {
     "consecutive_failures": 0,
@@ -381,9 +381,18 @@
         "start": "2027-06-18T01:40:00+00:00",
         "end": "2027-06-18T04:40:00+00:00",
         "completed": false
+      },
+      {
+        "uid": "espn-mlb-401894888",
+        "league": "MLB",
+        "title": "Seattle Mariners - Los Angeles Angels",
+        "venue": "T-Mobile Park",
+        "start": "2027-06-19T02:10:00+00:00",
+        "end": "2027-06-19T05:10:00+00:00",
+        "completed": false
       }
     ],
-    "last_success_utc": "2026-12-20T13:35:05.374807+00:00"
+    "last_success_utc": "2026-12-21T16:58:37.564724+00:00"
   },
   "NHL": {
     "consecutive_failures": 0,
@@ -677,17 +686,17 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-20T13:35:05.374807+00:00"
+    "last_success_utc": "2026-12-21T16:58:37.564724+00:00"
   },
   "WNBA": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-20T13:35:05.374807+00:00"
+    "last_success_utc": "2026-12-21T16:58:37.564724+00:00"
   },
   "MLS": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-20T13:35:05.374807+00:00"
+    "last_success_utc": "2026-12-21T16:58:37.564724+00:00"
   },
   "NWSL": {
     "consecutive_failures": 0,
@@ -720,11 +729,11 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-20T13:35:05.374807+00:00"
+    "last_success_utc": "2026-12-21T16:58:37.564724+00:00"
   },
   "WorldCup": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-20T13:35:05.374807+00:00"
+    "last_success_utc": "2026-12-21T16:58:37.564724+00:00"
   }
 }
