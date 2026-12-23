@@ -1,9 +1,9 @@
 {
-  "run_utc": "2026-12-22T15:07:35Z",
+  "run_utc": "2026-12-23T14:59:20Z",
   "leagues": {
     "NFL": {
       "status": "fresh",
-      "fetched": 134,
+      "fetched": 123,
       "kept": 3,
       "in_season": true
     },
@@ -15,13 +15,13 @@
     },
     "MLB": {
       "status": "fresh",
-      "fetched": 1625,
-      "kept": 40,
+      "fetched": 1639,
+      "kept": 41,
       "in_season": false
     },
     "NHL": {
       "status": "fresh",
-      "fetched": 972,
+      "fetched": 967,
       "kept": 32,
       "in_season": true
     },
@@ -33,7 +33,7 @@
     },
     "MLS": {
       "status": "fresh",
-      "fetched": 177,
+      "fetched": 188,
       "kept": 0,
       "in_season": true
     },
@@ -51,7 +51,7 @@
     }
   },
   "flags": [],
-  "total_events": 78,
+  "total_events": 79,
   "escalations": [],
   "anomalies": []
 }
