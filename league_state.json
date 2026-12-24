@@ -30,12 +30,12 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-23T14:59:20.375013+00:00"
+    "last_success_utc": "2026-12-24T14:57:06.497700+00:00"
   },
   "CFB": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-23T14:59:20.375013+00:00"
+    "last_success_utc": "2026-12-24T14:57:06.497700+00:00"
   },
   "MLB": {
     "consecutive_failures": 0,
@@ -408,22 +408,22 @@
         "start": "2027-06-20T20:10:00+00:00",
         "end": "2027-06-20T23:10:00+00:00",
         "completed": false
+      },
+      {
+        "uid": "espn-mlb-401894939",
+        "league": "MLB",
+        "title": "Seattle Mariners - Miami Marlins",
+        "venue": "T-Mobile Park",
+        "start": "2027-06-22T01:40:00+00:00",
+        "end": "2027-06-22T04:40:00+00:00",
+        "completed": false
       }
     ],
-    "last_success_utc": "2026-12-23T14:59:20.375013+00:00"
+    "last_success_utc": "2026-12-24T14:57:06.497700+00:00"
   },
   "NHL": {
     "consecutive_failures": 0,
     "cached_events": [
-      {
-        "uid": "espn-nhl-401892778",
-        "league": "NHL",
-        "title": "Seattle Kraken 3 - 2 Anaheim Ducks",
-        "venue": "Climate Pledge Arena",
-        "start": "2026-11-24T02:40:00+00:00",
-        "end": "2026-11-24T05:10:00+00:00",
-        "completed": true
-      },
       {
         "uid": "espn-nhl-401892794",
         "league": "NHL",
@@ -704,17 +704,17 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-23T14:59:20.375013+00:00"
+    "last_success_utc": "2026-12-24T14:57:06.497700+00:00"
   },
   "WNBA": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-23T14:59:20.375013+00:00"
+    "last_success_utc": "2026-12-24T14:57:06.497700+00:00"
   },
   "MLS": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-23T14:59:20.375013+00:00"
+    "last_success_utc": "2026-12-24T14:57:06.497700+00:00"
   },
   "NWSL": {
     "consecutive_failures": 0,
@@ -747,11 +747,11 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-23T14:59:20.375013+00:00"
+    "last_success_utc": "2026-12-24T14:57:06.497700+00:00"
   },
   "WorldCup": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-23T14:59:20.375013+00:00"
+    "last_success_utc": "2026-12-24T14:57:06.497700+00:00"
   }
 }
