@@ -3,6 +3,15 @@
     "consecutive_failures": 0,
     "cached_events": [
       {
+        "uid": "espn-nfl-401873143",
+        "league": "NFL",
+        "title": "Seattle Seahawks - Los Angeles Rams",
+        "venue": "Lumen Field",
+        "start": "2026-12-26T01:15:00+00:00",
+        "end": "2026-12-26T04:15:00+00:00",
+        "completed": false
+      },
+      {
         "uid": "espn-nfl-401873108",
         "league": "NFL",
         "title": "Seattle Seahawks 36 - 10 Dallas Cowboys",
@@ -19,23 +28,14 @@
         "start": "2026-12-13T21:25:00+00:00",
         "end": "2026-12-14T00:25:00+00:00",
         "completed": true
-      },
-      {
-        "uid": "espn-nfl-401873143",
-        "league": "NFL",
-        "title": "Seattle Seahawks - Los Angeles Rams",
-        "venue": "Lumen Field",
-        "start": "2026-12-26T01:15:00+00:00",
-        "end": "2026-12-26T04:15:00+00:00",
-        "completed": false
       }
     ],
-    "last_success_utc": "2026-12-24T14:57:06.497700+00:00"
+    "last_success_utc": "2026-12-25T14:56:11.528277+00:00"
   },
   "CFB": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-24T14:57:06.497700+00:00"
+    "last_success_utc": "2026-12-25T14:56:11.528277+00:00"
   },
   "MLB": {
     "consecutive_failures": 0,
@@ -417,9 +417,18 @@
         "start": "2027-06-22T01:40:00+00:00",
         "end": "2027-06-22T04:40:00+00:00",
         "completed": false
+      },
+      {
+        "uid": "espn-mlb-401894954",
+        "league": "MLB",
+        "title": "Seattle Mariners - Miami Marlins",
+        "venue": "T-Mobile Park",
+        "start": "2027-06-23T01:40:00+00:00",
+        "end": "2027-06-23T04:40:00+00:00",
+        "completed": false
       }
     ],
-    "last_success_utc": "2026-12-24T14:57:06.497700+00:00"
+    "last_success_utc": "2026-12-25T14:56:11.528277+00:00"
   },
   "NHL": {
     "consecutive_failures": 0,
@@ -704,17 +713,17 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-24T14:57:06.497700+00:00"
+    "last_success_utc": "2026-12-25T14:56:11.528277+00:00"
   },
   "WNBA": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-24T14:57:06.497700+00:00"
+    "last_success_utc": "2026-12-25T14:56:11.528277+00:00"
   },
   "MLS": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-24T14:57:06.497700+00:00"
+    "last_success_utc": "2026-12-25T14:56:11.528277+00:00"
   },
   "NWSL": {
     "consecutive_failures": 0,
@@ -747,11 +756,11 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-24T14:57:06.497700+00:00"
+    "last_success_utc": "2026-12-25T14:56:11.528277+00:00"
   },
   "WorldCup": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-24T14:57:06.497700+00:00"
+    "last_success_utc": "2026-12-25T14:56:11.528277+00:00"
   }
 }
