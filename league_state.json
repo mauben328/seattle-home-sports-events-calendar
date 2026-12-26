@@ -3,15 +3,6 @@
     "consecutive_failures": 0,
     "cached_events": [
       {
-        "uid": "espn-nfl-401873143",
-        "league": "NFL",
-        "title": "Seattle Seahawks - Los Angeles Rams",
-        "venue": "Lumen Field",
-        "start": "2026-12-26T01:15:00+00:00",
-        "end": "2026-12-26T04:15:00+00:00",
-        "completed": false
-      },
-      {
         "uid": "espn-nfl-401873108",
         "league": "NFL",
         "title": "Seattle Seahawks 36 - 10 Dallas Cowboys",
@@ -28,14 +19,23 @@
         "start": "2026-12-13T21:25:00+00:00",
         "end": "2026-12-14T00:25:00+00:00",
         "completed": true
+      },
+      {
+        "uid": "espn-nfl-401873143",
+        "league": "NFL",
+        "title": "Seattle Seahawks 20 - 13 Los Angeles Rams",
+        "venue": "Lumen Field",
+        "start": "2026-12-26T01:15:00+00:00",
+        "end": "2026-12-26T04:15:00+00:00",
+        "completed": true
       }
     ],
-    "last_success_utc": "2026-12-25T14:56:11.528277+00:00"
+    "last_success_utc": "2026-12-26T14:18:46.032689+00:00"
   },
   "CFB": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-25T14:56:11.528277+00:00"
+    "last_success_utc": "2026-12-26T14:18:46.032689+00:00"
   },
   "MLB": {
     "consecutive_failures": 0,
@@ -426,22 +426,22 @@
         "start": "2027-06-23T01:40:00+00:00",
         "end": "2027-06-23T04:40:00+00:00",
         "completed": false
+      },
+      {
+        "uid": "espn-mlb-401894968",
+        "league": "MLB",
+        "title": "Seattle Mariners - Miami Marlins",
+        "venue": "T-Mobile Park",
+        "start": "2027-06-23T20:10:00+00:00",
+        "end": "2027-06-23T23:10:00+00:00",
+        "completed": false
       }
     ],
-    "last_success_utc": "2026-12-25T14:56:11.528277+00:00"
+    "last_success_utc": "2026-12-26T14:18:46.032689+00:00"
   },
   "NHL": {
     "consecutive_failures": 0,
     "cached_events": [
-      {
-        "uid": "espn-nhl-401892794",
-        "league": "NHL",
-        "title": "Seattle Kraken 1 - 3 Chicago Blackhawks",
-        "venue": "Climate Pledge Arena",
-        "start": "2026-11-26T02:40:00+00:00",
-        "end": "2026-11-26T05:10:00+00:00",
-        "completed": true
-      },
       {
         "uid": "espn-nhl-401892822",
         "league": "NHL",
@@ -713,17 +713,17 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-25T14:56:11.528277+00:00"
+    "last_success_utc": "2026-12-26T14:18:46.032689+00:00"
   },
   "WNBA": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-25T14:56:11.528277+00:00"
+    "last_success_utc": "2026-12-26T14:18:46.032689+00:00"
   },
   "MLS": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-25T14:56:11.528277+00:00"
+    "last_success_utc": "2026-12-26T14:18:46.032689+00:00"
   },
   "NWSL": {
     "consecutive_failures": 0,
@@ -756,11 +756,11 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-25T14:56:11.528277+00:00"
+    "last_success_utc": "2026-12-26T14:18:46.032689+00:00"
   },
   "WorldCup": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-25T14:56:11.528277+00:00"
+    "last_success_utc": "2026-12-26T14:18:46.032689+00:00"
   }
 }

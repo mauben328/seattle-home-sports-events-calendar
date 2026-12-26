@@ -1,9 +1,9 @@
 {
-  "run_utc": "2026-12-25T14:56:11Z",
+  "run_utc": "2026-12-26T14:18:46Z",
   "leagues": {
     "NFL": {
       "status": "fresh",
-      "fetched": 122,
+      "fetched": 121,
       "kept": 3,
       "in_season": true
     },
@@ -15,14 +15,14 @@
     },
     "MLB": {
       "status": "fresh",
-      "fetched": 1667,
-      "kept": 43,
+      "fetched": 1681,
+      "kept": 44,
       "in_season": false
     },
     "NHL": {
       "status": "fresh",
-      "fetched": 959,
-      "kept": 31,
+      "fetched": 945,
+      "kept": 30,
       "in_season": true
     },
     "WNBA": {
@@ -33,7 +33,7 @@
     },
     "MLS": {
       "status": "fresh",
-      "fetched": 186,
+      "fetched": 200,
       "kept": 0,
       "in_season": true
     },
