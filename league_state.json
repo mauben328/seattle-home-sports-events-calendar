@@ -30,12 +30,12 @@
         "completed": true
       }
     ],
-    "last_success_utc": "2026-12-28T17:57:33.260080+00:00"
+    "last_success_utc": "2026-12-29T15:52:30.892031+00:00"
   },
   "CFB": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-28T17:57:33.260080+00:00"
+    "last_success_utc": "2026-12-29T15:52:30.892031+00:00"
   },
   "MLB": {
     "consecutive_failures": 0,
@@ -437,20 +437,11 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-28T17:57:33.260080+00:00"
+    "last_success_utc": "2026-12-29T15:52:30.892031+00:00"
   },
   "NHL": {
     "consecutive_failures": 0,
     "cached_events": [
-      {
-        "uid": "espn-nhl-401892822",
-        "league": "NHL",
-        "title": "Seattle Kraken 2 - 3 Edmonton Oilers",
-        "venue": "Climate Pledge Arena",
-        "start": "2026-11-29T03:00:00+00:00",
-        "end": "2026-11-29T05:30:00+00:00",
-        "completed": true
-      },
       {
         "uid": "espn-nhl-401892837",
         "league": "NHL",
@@ -713,17 +704,17 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-28T17:57:33.260080+00:00"
+    "last_success_utc": "2026-12-29T15:52:30.892031+00:00"
   },
   "WNBA": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-28T17:57:33.260080+00:00"
+    "last_success_utc": "2026-12-29T15:52:30.892031+00:00"
   },
   "MLS": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-28T17:57:33.260080+00:00"
+    "last_success_utc": "2026-12-29T15:52:30.892031+00:00"
   },
   "NWSL": {
     "consecutive_failures": 0,
@@ -756,11 +747,11 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-28T17:57:33.260080+00:00"
+    "last_success_utc": "2026-12-29T15:52:30.892031+00:00"
   },
   "WorldCup": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-28T17:57:33.260080+00:00"
+    "last_success_utc": "2026-12-29T15:52:30.892031+00:00"
   }
 }
