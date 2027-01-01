@@ -1,5 +1,5 @@
 {
-  "run_utc": "2026-12-31T15:30:07Z",
+  "run_utc": "2027-01-01T15:55:35Z",
   "leagues": {
     "NFL": {
       "status": "fresh",
@@ -15,14 +15,14 @@
     },
     "MLB": {
       "status": "fresh",
-      "fetched": 1744,
+      "fetched": 1759,
       "kept": 44,
       "in_season": false
     },
     "NHL": {
       "status": "fresh",
-      "fetched": 909,
-      "kept": 29,
+      "fetched": 900,
+      "kept": 28,
       "in_season": true
     },
     "WNBA": {
@@ -35,11 +35,11 @@
       "status": "fresh",
       "fetched": 192,
       "kept": 0,
-      "in_season": true
+      "in_season": false
     },
     "NWSL": {
       "status": "fresh",
-      "fetched": 61,
+      "fetched": 65,
       "kept": 3,
       "in_season": false
     },
@@ -51,7 +51,7 @@
     }
   },
   "flags": [],
-  "total_events": 79,
+  "total_events": 78,
   "escalations": [],
   "anomalies": []
 }

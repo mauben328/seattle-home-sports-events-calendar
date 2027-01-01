@@ -30,12 +30,12 @@
         "completed": true
       }
     ],
-    "last_success_utc": "2026-12-31T15:30:07.106718+00:00"
+    "last_success_utc": "2027-01-01T15:55:35.204381+00:00"
   },
   "CFB": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-31T15:30:07.106718+00:00"
+    "last_success_utc": "2027-01-01T15:55:35.204381+00:00"
   },
   "MLB": {
     "consecutive_failures": 0,
@@ -437,20 +437,11 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-31T15:30:07.106718+00:00"
+    "last_success_utc": "2027-01-01T15:55:35.204381+00:00"
   },
   "NHL": {
     "consecutive_failures": 0,
     "cached_events": [
-      {
-        "uid": "espn-nhl-401892837",
-        "league": "NHL",
-        "title": "Seattle Kraken 2 - 4 Dallas Stars",
-        "venue": "Climate Pledge Arena",
-        "start": "2026-12-02T02:40:00+00:00",
-        "end": "2026-12-02T05:10:00+00:00",
-        "completed": true
-      },
       {
         "uid": "espn-nhl-401892852",
         "league": "NHL",
@@ -704,17 +695,17 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-31T15:30:07.106718+00:00"
+    "last_success_utc": "2027-01-01T15:55:35.204381+00:00"
   },
   "WNBA": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-31T15:30:07.106718+00:00"
+    "last_success_utc": "2027-01-01T15:55:35.204381+00:00"
   },
   "MLS": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-31T15:30:07.106718+00:00"
+    "last_success_utc": "2027-01-01T15:55:35.204381+00:00"
   },
   "NWSL": {
     "consecutive_failures": 0,
@@ -747,11 +738,11 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2026-12-31T15:30:07.106718+00:00"
+    "last_success_utc": "2027-01-01T15:55:35.204381+00:00"
   },
   "WorldCup": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2026-12-31T15:30:07.106718+00:00"
+    "last_success_utc": "2027-01-01T15:55:35.204381+00:00"
   }
 }
