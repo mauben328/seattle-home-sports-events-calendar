@@ -30,12 +30,12 @@
         "completed": true
       }
     ],
-    "last_success_utc": "2027-01-01T15:55:35.204381+00:00"
+    "last_success_utc": "2027-01-02T14:40:35.107862+00:00"
   },
   "CFB": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2027-01-01T15:55:35.204381+00:00"
+    "last_success_utc": "2027-01-02T14:40:35.107862+00:00"
   },
   "MLB": {
     "consecutive_failures": 0,
@@ -437,7 +437,7 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2027-01-01T15:55:35.204381+00:00"
+    "last_success_utc": "2027-01-02T14:40:35.107862+00:00"
   },
   "NHL": {
     "consecutive_failures": 0,
@@ -695,17 +695,17 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2027-01-01T15:55:35.204381+00:00"
+    "last_success_utc": "2027-01-02T14:40:35.107862+00:00"
   },
   "WNBA": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2027-01-01T15:55:35.204381+00:00"
+    "last_success_utc": "2027-01-02T14:40:35.107862+00:00"
   },
   "MLS": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2027-01-01T15:55:35.204381+00:00"
+    "last_success_utc": "2027-01-02T14:40:35.107862+00:00"
   },
   "NWSL": {
     "consecutive_failures": 0,
@@ -738,11 +738,11 @@
         "completed": false
       }
     ],
-    "last_success_utc": "2027-01-01T15:55:35.204381+00:00"
+    "last_success_utc": "2027-01-02T14:40:35.107862+00:00"
   },
   "WorldCup": {
     "consecutive_failures": 0,
     "cached_events": [],
-    "last_success_utc": "2027-01-01T15:55:35.204381+00:00"
+    "last_success_utc": "2027-01-02T14:40:35.107862+00:00"
   }
 }

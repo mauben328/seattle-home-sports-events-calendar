@@ -1,5 +1,5 @@
 {
-  "run_utc": "2027-01-01T15:55:35Z",
+  "run_utc": "2027-01-02T14:40:35Z",
   "leagues": {
     "NFL": {
       "status": "fresh",
@@ -15,13 +15,13 @@
     },
     "MLB": {
       "status": "fresh",
-      "fetched": 1759,
+      "fetched": 1773,
       "kept": 44,
       "in_season": false
     },
     "NHL": {
       "status": "fresh",
-      "fetched": 900,
+      "fetched": 897,
       "kept": 28,
       "in_season": true
     },
@@ -33,13 +33,13 @@
     },
     "MLS": {
       "status": "fresh",
-      "fetched": 192,
+      "fetched": 203,
       "kept": 0,
       "in_season": false
     },
     "NWSL": {
       "status": "fresh",
-      "fetched": 65,
+      "fetched": 68,
       "kept": 3,
       "in_season": false
     },
